@@ -1,4 +1,4 @@
-📁 Project Structure
+Project Structure
  project.py
  patients.txt     (auto-created after first save)
 README.md
@@ -17,7 +17,8 @@ Menu-driven programming
 
 Data parsing (split, join)
 
-🛠 Features
+ Features
+ 
 ✔ Add Patient
 
 Store patient details including:
@@ -76,7 +77,7 @@ Step 3: Use the Menu
 4. Display All Patients
 5. Exit
 
-Sample patients.txt (auto-generated)
+Sample patients.txt (example)
 P001|Riya Sharma|22|Female|Asthma|Cold,Cough Syrup;Fever,Paracetamol
 P002|Aarav Verma|30|Male|Diabetic|Checkup,Insulin
 
